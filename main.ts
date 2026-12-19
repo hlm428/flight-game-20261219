@@ -1,3 +1,4 @@
+// STORMPOST v9 — ride three wind layers, thread the rings, outrun the storm wall.
 // STORMPOST — entry packager for make.fun (Node 22, standard library only).
 // The game lives in this directory's game/ folder as plain static HTML and ES modules
 // loaded offline with zero external requests: STORMPOST, a storm-wall airmail flight game —
